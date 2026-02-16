@@ -3,6 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+    <script src="index.js" type="module" defer></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
@@ -17,16 +21,18 @@
         </div>
     </div>
     <form id="content">
-        <label for="text" class="headings">Text to translate👇</label><br>
-        <textarea id="text" name="text" rows="5" cols="35"></textarea><br>
-        <label for="select-language" class="headings">Select language👇</label><br>
-        <input type="radio" id="french" name="language" value="french">
-        <label for="french">French<img src="./assets/fr-flag.png"></label><br>
-        <input type="radio" id="spanish" name="language" value="spanish">
-        <label for="spanish">Spanish<img src="./assets/sp-flag.png"></label><br>
-        <input type="radio" id="japanese" name="language" value="japanese">
-        <label for="japanese">Japanese<img src="./assets/jpn-flag.png"></label><br>
-        <button>Translate</button>
+        <h3 id="original" class="headings">Text to translate👇</h3><br>
+        <textarea id="text" name="text" rows="4" cols="35"></textarea><br>
+        <h3 id="translated" class="headings">Select language👇</h3><br>
+        <div id="translated-text">
+            <input type="radio" id="french" name="language" value="french">
+            <label for="french">French<img src="./assets/fr-flag.png"></label><br>
+            <input type="radio" id="spanish" name="language" value="spanish">
+            <label for="spanish">Spanish<img src="./assets/sp-flag.png"></label><br>
+            <input type="radio" id="japanese" name="language" value="japanese">
+            <label for="japanese">Japanese<img src="./assets/jpn-flag.png"></label><br>
+            <button id="submit">Translate</button>
+        </div>
     </form>
 </body>
 </html>
